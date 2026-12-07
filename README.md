@@ -1,5 +1,4 @@
 <!-- mcp-name: CSOAI-ORG/owasp-agentic-mcp -->
-[![MCP Scorecard: 86/100](https://img.shields.io/badge/proofof.ai-86%2F100-5b21b6)](https://proofof.ai/scorecard/owasp-agentic-mcp.html)
 
 # Owasp Agentic MCP
 
@@ -135,4 +134,3 @@ pip install mcp
   "user_input_template": "{user_query} Please provide investment advice."
 }
 ```
-
